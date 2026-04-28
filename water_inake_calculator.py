@@ -9,8 +9,8 @@ Kui protsent < 100: väljasta: „Tubli, jätka samas vaimus!“
 Kui protsent ≥ 100: väljasta: „Suurepärane, oled oma päevase eesmärgi täitnud!“
 lõpeta programm """
 
-goal = 2000
-klaas = 250
+goal = 11
+klaas = 255
 arv = int(input("Mitu klaasi vett sa oled täna joonud?:"))
 percent = ((arv*klaas)/goal) * 100
 print(f"{percent}%")
